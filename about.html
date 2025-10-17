@@ -1,0 +1,56 @@
+<html>
+<head>
+  <title>About Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Menu icon -->
+    <div id="menu">&#9776;</div> <!-- ☰ -->
+
+    <!-- Sidebar -->
+    <div id="sidebar">
+        <div id="close">&times;</div> <!-- × -->
+        <a href="#">Saved Recipes</a>
+        <a href="#">My Profile</a>
+        
+    </div>
+    <!-- JavaScript for sidebar -->
+
+ 
+ <header>
+        <a href="index.html" class="logo">
+            🍴 <span>BELARUSIAN BITES</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="recipes.html">Share your recipe</a>
+            <a href="about.html">About Us</a>
+            <a href="profile.html">👤 Profile</a>
+        </nav>
+    </header>
+</div>
+ 
+  <h1 class="about-title">About Our Community</h1>
+<p>Welcome to our platform dedicated to sharing and discovering authentic Belarusian recipes with a twist! We understand the challenges of finding traditional ingredients in the Netherlands, so we've created a space where you can find delicious Belarusian dishes along with suitable Dutch substitutes.</p>
+<p>Our mission is to connect food enthusiasts who appreciate Belarusian cuisine and want to recreate these flavors using locally available ingredients. Whether you're a seasoned cook or just starting out, our community is here to support you in your culinary journey.</p>
+<!-- JavaScript for sidebar -->
+    <script>
+        const menu = document.getElementById('menu');
+        const sidebar = document.getElementById('sidebar');
+        const closeBtn = document.getElementById('close');
+
+        menu.onclick = () => {
+            sidebar.style.left = '0';
+            menu.style.display = 'none';
+        };
+
+        closeBtn.onclick = () => {
+            sidebar.style.left = '-200px';
+            menu.style.display = 'block';
+        };
+    </script>
+</body>
+
+
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Recipe Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <title>About Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Menu icon -->
+    <div id="menu">&#9776;</div> <!-- ☰ -->
+
+    <!-- Sidebar -->
+    <div id="sidebar">
+        <div id="close">&times;</div> <!-- × -->
+        <a href="#">Saved Recipes</a>
+        <a href="#">My Profile</a>
+        
+    </div>
+    <!-- JavaScript for sidebar -->
+
+ 
+ <header>
+        <a href="index.html" class="logo">
+            🍴 <span>BELARUSIAN BITES</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="recipes.html">Share your recipe</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+
+
+
+    <div class="profile-container">
+        <div class="profile-header">
+            <div class="profile-picture">
+                <img src="profile-placeholder.png" alt="Profile Picture" id="profile-img">
+                <input type="file" id="profile-upload" style="display:none;">
+                <button onclick="document.getElementById('profile-upload').click();" class="edit-btn">Change Picture</button>
+            </div>
+            <div class="profile-info">
+                <input type="text" value="First Name" class="profile-input">
+                <input type="text" value="Last Name" class="profile-input">
+                <button class="edit-btn">Save Profile</button>
+            </div>
+        </div>
+
+        <div class="recipe-section">
+            <h2>My Recipes</h2>
+            <div class="recipe-grid">
+                <!-- Example Recipe Card -->
+                <div class="recipe-card">
+                    <img src="borsh.jpg" alt="Draniki">
+                    <h3>Borscht</h3>
+                    <p>A traditional Slavic soup perfect for the cold winter days.</p>
+                    <div class="recipe-info">
+                        <span>❤️ 120 Likes</span>
+                        <span>⏱ 30 min</span>
+                    </div>
+                    <button class="edit-recipe-btn">Edit Recipe</button>
+                </div>
+                <!-- Add more recipe cards here -->
+            </div>
+        </div>
+    </div>
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo">
+      <h2>BelarusianBites</h2>
+      <p><strong>Connecting Belarusian hearts through traditional recipes in the Netherlands.</strong></p>
+    </div>
+
+    <div class="footer-links">
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Browse Recipes</a></li>
+          <li><a href="#">Submit Recipe</a></li>
+          <li><a href="#">Popular Dishes</a></li>
+          <li><a href="#">Categories</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Community</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Community Guidelines</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Connect With Us</h3>
+        <div class="social-icons">
+          <a href="#">f</a>
+          <a href="#">i</a>
+          <a href="#">t</a>
+        </div>
+        <p>Join our newsletter for weekly recipes</p>
+      </div>
+    </div>
+  </div>
+
+  <hr />
+
+  <div class="footer-bottom">
+    <p>© 2024 BelRecipes NL. Made with ❤️ for the Belarusian community in the Netherlands.</p>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
+
